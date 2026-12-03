@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+build/
+.eslintcache
+.DS_Store
+*.log
+pnpm-lock.yaml
+LICENSE.md
+tsconfig.json
+tsconfig.*.json
